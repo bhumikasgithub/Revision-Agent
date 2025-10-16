@@ -1,0 +1,24 @@
+{
+  "topics_covered": [],
+  "last_activity": "2025-10-16T06:43:22.743952",
+  "preferred_level": null,
+  "exam_date": null,
+  "session_history": [
+    {
+      "intent": "ask",
+      "ts": "2025-10-16T06:42:27.559086"
+    },
+    {
+      "intent": "ask",
+      "ts": "2025-10-16T06:42:58.268078"
+    },
+    {
+      "intent": "ask",
+      "ts": "2025-10-16T06:43:15.125133"
+    },
+    {
+      "intent": "ask",
+      "ts": "2025-10-16T06:43:22.743937"
+    }
+  ]
+}
